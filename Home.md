@@ -1,9 +1,10 @@
 Welcome to the MDEL wiki!
 
-# Teams
-* Paper
-* Modeling
-* Data
+# Team Leads
+* Paper: Francesco De Toni
+* Modeling: 
+* Data: Benjamin Therien
+
 # Plan
 * Exploring which layers to freeze through finetuning and comparing perpleixty on a 20b model (ongoing) on a donated  [Redmond.ai](http://redmond.ai/) server.
 * Training a small llama model on expert data (next week) on SUMMIT.
@@ -16,3 +17,4 @@ Welcome to the MDEL wiki!
 * [HuggingFace Project](https://huggingface.co/Multi-Domain-Expert-Layers)
 * [Google Drive](https://drive.google.com/drive/folders/0AOjTZE7SJ7beUk9PVA)
 * [Meeting Notes](https://docs.google.com/document/d/1ICg791utSw3CXafMRHUfaxgIk1NMBlBakY_9vSaeYsE/edit)
+* [Relevant Papers](https://docs.google.com/document/d/1eULPCwrGegO1KHfbaNSn8JcWsn6Wczd5sjBgAjRpOto/edit)
