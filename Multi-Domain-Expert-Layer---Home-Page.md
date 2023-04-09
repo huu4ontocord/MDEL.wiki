@@ -6,6 +6,7 @@ We are a community empowering people from around the world to develop their own 
 ## Working Group Leads
 * Data: Benjamin Therien
 * Devops: Victor May & Julius ter Pelkwijk
+* Merging: Erik Orth & Gwendolyne Legate
 * Modeling: ?
 * Paper: Francesco De Toni
 
