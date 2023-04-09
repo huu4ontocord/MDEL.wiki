@@ -16,12 +16,12 @@ We are a community empowering people from around the world to develop their own 
 
 # Resources
 * [Project Description](https://docs.google.com/document/d/1JCzJ1wdBMBVwsFW4CWGUbX-YEDXB0yS4mfFbvwPLQrI/edit)
-* [Project Sign-Up Spreadsheet](https://docs.google.com/spreadsheets/d/1p43m6tTpRsOH8xheiTyzTzOTSrEo5ekSmqpHzUdQYQw/edit#gid=0) 
 * [Slack](ontocord.slack.com)
 * [HuggingFace Project](https://huggingface.co/Multi-Domain-Expert-Layers)
 * [Google Drive](https://drive.google.com/drive/folders/0AOjTZE7SJ7beUk9PVA)
 * [Meeting Notes](https://docs.google.com/document/d/1ICg791utSw3CXafMRHUfaxgIk1NMBlBakY_9vSaeYsE/edit)
 * [Relevant Papers](https://docs.google.com/document/d/1eULPCwrGegO1KHfbaNSn8JcWsn6Wczd5sjBgAjRpOto/edit)
+* Contact engage@ontocord.ai to join.
 
 # Participants
 
