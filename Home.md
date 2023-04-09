@@ -1,7 +1,9 @@
 Welcome to the MDEL wiki!
 
-# Team Leads
+# Project Roles
+## Working Group Leads
 * Data: Benjamin Therien
+* Devops: Victor May & Julius ter Pelkwijk
 * Modeling: ?
 * Paper: Francesco De Toni
 
