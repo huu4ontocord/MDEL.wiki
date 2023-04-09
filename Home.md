@@ -1,9 +1,9 @@
 Welcome to the MDEL wiki!
 
 # Team Leads
-* Paper: Francesco De Toni
-* Modeling: 
 * Data: Benjamin Therien
+* Modeling: ?
+* Paper: Francesco De Toni
 
 # Plan
 * Exploring which layers to freeze through finetuning and comparing perpleixty on a 20b model (ongoing) on a donated  [Redmond.ai](http://redmond.ai/) server.
