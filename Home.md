@@ -9,7 +9,7 @@ Welcome to the MDEL wiki!
 
 # Plan
 * Exploring which layers to freeze through finetuning and comparing perpleixty on a 20b model (ongoing) on a donated  [Redmond.ai](http://redmond.ai/) server.
-* Training a small llama model on expert data (next week) on SUMMIT.
+* Training a small model on expert data (next week) on SUMMIT.
 * LUMI training of one expert in 5-10 days.
 
 # Resources
