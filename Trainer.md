@@ -3,6 +3,7 @@
 1. The base model is GPT-NeoX
 1. All GPT-NeoX sizes should be supported, up to 20.
 1. The user will be able to specify which transformer block to train, leaving the rest frozen
+1. The user will be able to upload the trained model to HF hub
 
 # Questions
 1.  Are we going to train a base model from scratch?
