@@ -10,3 +10,10 @@
 1.  Which framework are we going to use for training?
 1.  On which compute provider are we going to train and does it have special requirements?
 1.  What data size are we going to train on?
+
+# Compute Providers
+There are 4 providers that are relevant to us
+* Summit
+* LUMI
+* Jean Zay
+* Riken 
