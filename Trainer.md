@@ -1,7 +1,7 @@
 # Requirements
 1. The training will be done with MLM loss
-1. The base model is GPT-Neo or Pythia
-1. All GPT-Neo sizes should be supported, up to 20.
+1. The base model is GPT-NeoX or Pythia (both have the same architecture)
+1. A model size of up to 20b params is to be supported
 1. The user will be able to specify which transformer block to train, leaving the rest frozen
 1. The user will be able to upload the trained model to HF hub
 
