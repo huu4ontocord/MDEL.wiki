@@ -19,7 +19,9 @@ EleutherAI + MILA + LAION and a Japanese lab (What's their name?) were the peopl
 There is a DeeperSpeed [version](https://github.com/EleutherAI/DeeperSpeed/tree/v2.0-summit) that can be used to train on SUMMIT.
 
 There is an effort to train LLAMA 1.5b on SUMMIT and we would like to train a few MDEL experts based on this model to test on SUMMIT.
-
-* LUMI
-* Jean Zay
-* Riken 
+## LUMI
+TBD
+## Jean Zay
+TBD
+## Riken 
+TBD
