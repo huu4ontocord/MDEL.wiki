@@ -20,7 +20,7 @@ There is a DeeperSpeed [version](https://github.com/EleutherAI/DeeperSpeed/tree/
 
 There is an effort to train LLAMA 1.5b on SUMMIT and we would like to train a few MDEL experts based on this model to test on SUMMIT.
 ## LUMI
-There is a BigScience fork of Megatron. Presumably 
+There is a BigScience fork of Megatron that can be used to train on LUMI. Presumably [this](https://github.com/bigscience-workshop/Megatron-DeepSpeed) one.
 ## Jean Zay
 This is a supercomputer that was used to train the BLOOM model. There are some details on [this](https://huggingface.co/blog/bloom-megatron-deepspeed) Huggingface blog post.
 TBD
