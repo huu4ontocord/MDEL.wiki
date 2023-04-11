@@ -12,7 +12,7 @@
 1.  What data size are we going to train on?
 
 # Compute Providers
-There are 4 providers that are relevant to us
+There are 4 providers that are relevant to us. See below for info on each of these.
 ## [SUMMIT](https://www.doeleadershipcomputing.org/)
 EleutherAI + MILA + LAION and a Japanese lab (What's their name?) were the people who got the SUMMIT/INCITE compute grant.
 
