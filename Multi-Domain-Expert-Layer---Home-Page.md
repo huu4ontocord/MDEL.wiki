@@ -7,7 +7,7 @@ We are a community empowering people from around the world to develop their own 
 * Data: Benjamin Therien
 * Devops: Victor May & Julius ter Pelkwijk
 * Merging: Erik Orth & Gwendolyne Legate
-* Modeling: ?
+* Modeling: Diganta Misra & Adalberto Junior
 * Paper: Francesco De Toni
 
 # Plan
