@@ -6,6 +6,7 @@
 1. The user will be able to upload the trained model to HF hub
 
 # Questions
+1.  Is the trainer for internal use only or also for the end-user?
 1.  Are we going to train a base model from scratch?
 1.  Which framework are we going to use for training?
 1.  On which compute provider are we going to train and does it have special requirements?
