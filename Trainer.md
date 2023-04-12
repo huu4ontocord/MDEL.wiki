@@ -13,7 +13,6 @@
 1.  What data size are we going to train on?
 
 # Compute Providers
-There are 4 providers that are relevant to us. See below for info on each of these.
 ## [SUMMIT](https://www.doeleadershipcomputing.org/)
 EleutherAI + MILA + LAION and a Japanese lab (What's their name?) were the people who got the SUMMIT/INCITE compute grant.
 
@@ -23,10 +22,13 @@ There is an effort to train LLAMA 1.5b on SUMMIT and we would like to train a fe
 ## LUMI
 There is a BigScience fork of Megatron that can be used to train on LUMI, which can be found [here](https://github.com/TurkuNLP/Megatron-DeepSpeed).
 
-https://github.com/TurkuNLP/Megatron-DeepSpeed
+Unlike the other providers, this one is AMD based.
 
 ## Jean Zay
 This is a supercomputer that was used to train the BLOOM model. There are some details on [this](https://huggingface.co/blog/bloom-megatron-deepspeed) Huggingface blog post.
-TBD
+
+## JUWELS
+We can get a few GPU thousands hours there.
+
 ## Riken 
-TBD
+There is a big CPU cluster and a smaller GPU cluster.
