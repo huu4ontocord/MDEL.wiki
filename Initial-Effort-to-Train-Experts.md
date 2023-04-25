@@ -18,14 +18,14 @@ Layers to train: 9-13 and/or 9-16.
 Learning rate: 
 
 # Who is training what
-@Kshitij Gupta
+@Kshitij Gupta (On SUMMIT)
 * Python (github subset)
 * Arxiv
 * Stories (Books1?)
 * Law (Freelaw)
 * Patents (USPTO)
 
-@Victor May
+@Victor May (On 8GPU Box)
 * USPTO
 * Phil
 
