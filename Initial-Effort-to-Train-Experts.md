@@ -15,7 +15,7 @@ To start, let's take one shard of the pile https://the-eye.eu/public/AI/pile/tra
 
 # Hyperparameters
 Layers to train: 9-13 and/or 9-16.
-Learning rate: 
+Learning rate: 2e-4 (taken from CBTM paper)
 
 # Who is training what
 @Kshitij Gupta (On SUMMIT)
