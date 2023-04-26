@@ -4,11 +4,11 @@ We want to start with 1B Pythia
 # Domains
 Let's aim for 5 experts by end of next week and just use the PILE:
 https://the-eye.eu/public/AI/pile_preliminary_components/
-Python (github subset)
-Arxiv
-Stories (Books1?)
-Law (Freelaw)
-Patents (USPTO)
+* Python (github subset)
+* Arxiv
+* Stories (Books1?)
+* Law (Freelaw)
+* Patents (USPTO)
 
 # Dataset details
 To start, let's take one shard of the pile https://the-eye.eu/public/AI/pile/train/ just take shard1. Subsample to be similar size as the dataset above ^. And create a mixture of the dataset. 
